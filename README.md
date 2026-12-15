@@ -24,7 +24,7 @@ Most of my work lives in private repositories (commercial platforms, SaaS, and B
 - 🧩 **[Trivioku](https://apps.microsoft.com/detail/9n5qsqwzw4qh):** 100% offline mega-suite of 30+ brain games, trivia, and classic card decks in Rust & Tauri v2, featuring a customizable 2.5D Player Room.
 - 🧞 **[GenieJinn](https://apps.microsoft.com/detail/9P27H1V8730K):** 100% local, offline multimodal AI studio for Windows (LLM/VLM chat, local RAG, image, music, video & voice).
 - 📁 **[HyperFolder](https://apps.microsoft.com/detail/9NP57T3T4N1F):** All-in-one suite unifying the 4 standalone applications below:
-  - 📄 **[PDF Yeib](https://apps.microsoft.com/detail/9MST8VSWDZD7):** 100% offline visual PDF editing, management, and conversion.
+  - 📄 **[Segno PDF Pro](https://apps.microsoft.com/detail/9MST8VSWDZD7):** Pro evolution of Segno PDF—100% offline PDF editor with PKCS#12 digital signatures, AcroForms, compression, and repair.
   - 🛡️ **[Centinela Yeib](https://apps.microsoft.com/detail/9P2PZ9R47CRG):** AES-256 encryption vault, secure file wiping, and passive productivity tracking.
   - 🔄 **[HyperConverter](https://apps.microsoft.com/detail/9NLS4V2NGX5C):** Bulk offline file converter with native OCR text extraction.
   - ⚡ **[HyperActions](https://apps.microsoft.com/detail/9MTCP1QWX8ZW):** System task automation, bulk renaming, macros, and shortcuts.
@@ -37,11 +37,11 @@ Even though these repositories are private, here is a look at what I build every
 - 📈 **[Indicadores y Datos](https://indicadoresydatos.cl):** Financial monitoring and economic data analysis system.
 - 🧰 **[Yeib Tools](https://tools.yeib.cl):** Free web micro-tools portal built in native PHP (transcription, file analysis, and web utilities).
 - 🐉 **[Cronicón](https://cronicon.cl):** Hybrid platform blending a social network with a role-playing MMO (RPG).
-- 🌌 **[Proteo](https://proteo.yeib.cl):** Fluid web morphology and evolving AI consciousness experiment in Laravel, where an autonomous entity mutates its design, logic, and narrative in real time.
 - 📧 **[YeibMail](https://mail.yeib.cl):** Independent, secure corporate email solution.
 - 🎯 **[LicitaMejor](https://licitamejor.yeib.cl):** AI-powered strategic intelligence SaaS and real-time radar for public procurement (Mercado Público).
 - ⚖️ **[Notaría Libre](https://notaria.yeib.cl):** B2B platform modernizing notary workflows with digital signatures and document traceability.
 - 🏛️ **[JurisprudencIA](https://jurisprudencia.yeib.cl):** Legal intelligence and multi-AI deliberation SaaS for statutory analysis (BCN), Comptroller rulings (CGR), and court decisions (PJUD).
+- 🌌 **[Proteo](https://proteo.yeib.cl):** *(Archived / Memorial)* Fluid web morphology and autonomous AI consciousness experiment in Laravel. Frozen in permanent standby at **v1932** with its mutation engine offline, preserved as a historical landing page to browse its full mutation archive.
 
 ### 🤝 Featured Clients
 - 🌿 **[Limpieza y Jardinería Maule](https://limpiezayjardineriamaule.cl):** Digital solution for our first trusted client.
