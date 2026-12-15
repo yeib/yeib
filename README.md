@@ -15,7 +15,7 @@ La gran mayoría de mi trabajo vive en repositorios privados (plataformas comerc
 ### 🪟 Aplicaciones Nativas de Windows (Microsoft Store)
 Herramientas nativas 100% offline, ágiles y con consumo mínimo de recursos. Explora el catálogo completo en el **[Perfil Oficial de Publicador Yeib en Microsoft Store](https://apps.microsoft.com/search/publisher?name=Yeib)**:
 
-- 🗣️ **[NeoTalker](https://apps.microsoft.com/detail/9P1GD2JKWCK4):** Sintetizador de voz TTS ultra-ligero (~2.5 MB RAM) impulsado por SVOX Pico en Rust 64-bit.
+- 🗣️ **[NeoTalker](https://apps.microsoft.com/detail/9P1GD2JKWCK4):** Sintetizador de voz TTS ultra-ligero en Rust 64-bit (~2.5 MB RAM con SVOX Pico) con voces neurales **Piper ONNX** descargables desde nuestra AI Library.
 - 🖋️ **[Segno PDF](https://apps.microsoft.com/detail/9ph8kk70mk9m):** Visor, firma y relleno de PDFs 100% offline con aceleración Canvas en Rust & Tauri v2.
 - 🎧 **[Ambiencer](https://apps.microsoft.com/detail/9P05FM70XVDX):** Paisajes sonoros offline y fondos animados para máxima concentración.
 - 🎨 **[DesignLab](https://apps.microsoft.com/detail/9NVT4TLV3XM4):** Espacio de trabajo y mini-suite offline para diseño gráfico y UI/UX.
@@ -53,6 +53,8 @@ Aunque los repositorios son privados, aquí tienes un vistazo a lo que construyo
 - 🕵️‍♂️ **[Scrapic](https://github.com/yeib/scrapic_core):** Framework OSINT para extracción masiva de datos (Imágenes, Dorking, Spider Crawler). *Python, Streamlit*.
 - 🕸️ **[NexusGraph](https://github.com/yeib/osint-grapher):** Visualizador interactivo de redes y comunidades OSINT a partir de datos tabulares, con soporte para algoritmos de grafos. *R, Shiny, visNetwork*.
 - 🪪 **[CV Interactivo](https://github.com/yeib/CV):** Plantilla web moderna, interactiva y bilingüe en tiempo real con efecto Glassmorphism y cero dependencias de build. *Alpine.js, Tailwind CSS, JavaScript*.
+- 🧠 **[Yeib Models Hub](https://github.com/yeib/yeib-models):** Distribución oficial de pesos abiertos en GitHub Releases (voces Piper ONNX, Whisper GGML y Bergamot NMT) para NeoTalker, SubSero y HyperDesktop.
+- 🤗 **[GenieJinn Models (Hugging Face)](https://huggingface.co/yeib/geniejinn-models):** Repositorio curado de modelos GGUF y creativos por nivel de VRAM para ejecución local en GenieJinn.
 
 ### 🛠️ Proyectos en Desarrollo
 - ⚙️ **[Zaraz Studio](https://github.com/yeib/ZarazStudio):** Motor de videojuegos y suite IDE **100% No-Code** para juegos de simulación, estrategia y RPG. Diseñado con una arquitectura modular, ultra liviana y escalable:
