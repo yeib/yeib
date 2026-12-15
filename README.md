@@ -21,7 +21,7 @@ Most of my work lives in private repositories (commercial platforms, SaaS, and B
 - 🎨 **[DesignLab](https://apps.microsoft.com/detail/9NVT4TLV3XM4):** Offline workspace and mini-suite for graphic design and UI/UX.
 - 📝 **[SubSero](https://apps.microsoft.com/detail/9nqd3fbs9zlx):** Smart subtitle editor with timeline sync and offline contextual translation.
 - 💰 **[ConTroll](https://apps.microsoft.com/detail/9PM5FNXJH9D5):** 100% offline gamified personal finance manager (Troll-o-meter) with a smart spreadsheet import wizard.
-- 🧩 **[Trivioku](https://apps.microsoft.com/detail/9n5qsqwzw4qh):** 100% offline mega-suite of 30+ brain games, trivia, and classic card decks in Rust & Tauri v2, featuring a customizable 2.5D Player Room.
+- 🧩 **[Trivioku Suite](https://apps.microsoft.com/detail/9n5qsqwzw4qh):** 100% offline mega-suite of 40+ brain games, trivia, and classic card decks in Rust & Tauri v2, featuring a customizable 2.5D Player Room.
 - 🧞 **[GenieJinn](https://apps.microsoft.com/detail/9P27H1V8730K):** 100% local, offline multimodal AI studio for Windows (LLM/VLM chat, local RAG, image, music, video & voice).
 - 📁 **[HyperFolder](https://apps.microsoft.com/detail/9NP57T3T4N1F):** All-in-one suite unifying the 4 standalone applications below:
   - 📄 **[Segno PDF Pro](https://apps.microsoft.com/detail/9MST8VSWDZD7):** Pro evolution of Segno PDF—100% offline PDF editor with PKCS#12 digital signatures, AcroForms, compression, and repair.
