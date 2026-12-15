@@ -1,76 +1,76 @@
 <div align="center">
   <a href="https://yeib.cl" target="_blank"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="150" /></a>
-  <h1>¡Hola! Soy Yeib 👋</h1>
-  <p><b>Desarrollador de Software Multiplataforma | Software Nativo para Windows, Ecosistemas Web & Indie Game Dev</b></p>
+  <h1>Hi! I'm Yeib 👋</h1>
+  <p><b>Cross-Platform Software Developer | Native Windows Apps, Web Ecosystems & Indie Game Dev</b></p>
   <a href="https://yeib.cl" target="_blank">🌐 yeib.cl</a> &nbsp;|&nbsp; <a href="https://cv.yeib.cl" target="_blank">📄 CV</a> &nbsp;|&nbsp; <a href="https://g.dev/yeib" target="_blank">🧑‍💻 g.dev</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/yeib" target="_blank">💼 LinkedIn</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/@yeib" target="_blank">😸 Product Hunt</a> &nbsp;|&nbsp; <a href="https://dribbble.com/yeib" target="_blank">🏀 Dribbble</a>
 </div>
 
 ---
 
-### 🚀 Sobre mí
-Soy un desarrollador independiente enfocado en la intersección entre tecnología, cultura, música, IA y videojuegos. En la web, mi stack central es TypeScript, React y Laravel. En escritorio, mi mayor logro es haber desarrollado en solitario **13 aplicaciones nativas publicadas en la Microsoft Store** utilizando Rust, Tauri y React / Vanilla JS (empaquetadas con Vite). No me interesan los clichés tecnológicos ni el humo; simplemente construyo plataformas, motores y soluciones reales (como una enorme biblioteca digital pública gratuita, un motor de videojuegos propio en pleno desarrollo con Rust, WGPU y WebAssembly, y mis proyectos open-source —Scrapic, NexusGraph, Segno PDF, Yeivily, yeib_print y CV— que puedes explorar más abajo).
+### 🚀 About Me
+I'm an independent developer working at the intersection of technology, culture, music, AI, and gaming. On the web, my core stack is TypeScript, React, and Laravel. On the desktop, my proudest achievement is solo-developing and publishing **13 native Windows applications on the Microsoft Store** built with Rust, Tauri, and React / Vanilla JS (powered by Vite). I don't care about tech buzzwords or hype; I just build real platforms, engines, and tools (like a massive free digital public library, a custom game engine in active development using Rust, WGPU, and WebAssembly, and my open-source projects —Scrapic, NexusGraph, Segno PDF, Yeivily, yeib_print, and CV— which you can explore below).
 
-La gran mayoría de mi trabajo vive en repositorios privados (plataformas comerciales, SaaS y soluciones B2B). Puedes ver mi ritmo de desarrollo diario en el gráfico de contribuciones y explorar mi selección de proyectos de código abierto.
+Most of my work lives in private repositories (commercial platforms, SaaS, and B2B solutions). You can check my daily development pace in the contribution graph and browse a curated selection of my open-source projects below.
 
-### 🪟 Aplicaciones Nativas de Windows (Microsoft Store)
-Herramientas nativas 100% offline, ágiles y con consumo mínimo de recursos. Explora el catálogo completo en el **[Perfil Oficial de Publicador Yeib en Microsoft Store](https://apps.microsoft.com/search/publisher?name=Yeib)**:
+### 🪟 Native Windows Applications (Microsoft Store)
+100% offline, fast, low-footprint native tools. Explore the full catalog on the **[Official Yeib Publisher Profile on Microsoft Store](https://apps.microsoft.com/search/publisher?name=Yeib)**:
 
-- 🗣️ **[NeoTalker](https://apps.microsoft.com/detail/9P1GD2JKWCK4):** Sintetizador de voz TTS ultra-ligero en Rust 64-bit (~2.5 MB RAM con SVOX Pico) con voces neurales **Piper ONNX** descargables desde nuestra AI Library.
-- 🖋️ **[Segno PDF](https://apps.microsoft.com/detail/9ph8kk70mk9m):** Visor, firma y relleno de PDFs 100% offline con aceleración Canvas en Rust & Tauri v2.
-- 🎧 **[Ambiencer](https://apps.microsoft.com/detail/9P05FM70XVDX):** Paisajes sonoros offline y fondos animados para máxima concentración.
-- 🎨 **[DesignLab](https://apps.microsoft.com/detail/9NVT4TLV3XM4):** Espacio de trabajo y mini-suite offline para diseño gráfico y UI/UX.
-- 📝 **[SubSero](https://apps.microsoft.com/detail/9nqd3fbs9zlx):** Editor inteligente de subtítulos con sincronización temporal y traducción contextual offline.
-- 💰 **[ConTroll](https://apps.microsoft.com/detail/9PM5FNXJH9D5):** Gestión financiera personal 100% offline, gamificada (Troll-o-meter) y con importador inteligente de planillas.
-- 🧩 **[Trivioku](https://apps.microsoft.com/detail/9n5qsqwzw4qh):** Mega-suite 100% offline de 30+ minijuegos mentales, trivia y naipes clásicos en Rust & Tauri v2, con diorama 2.5D personalizable.
-- 🧞 **[GenieJinn](https://apps.microsoft.com/detail/9P27H1V8730K):** Estudio de IA multimodal 100% local y offline para Windows (chat LLM/VLM, RAG local, imagen, música, video y voz).
-- 📁 **[HyperFolder](https://apps.microsoft.com/detail/9NP57T3T4N1F):** Suite todo en uno que unifica las 4 aplicaciones independientes de abajo:
-  - 📄 **[PDF Yeib](https://apps.microsoft.com/detail/9MST8VSWDZD7):** Edición, gestión y conversión visual de documentos PDF 100% offline.
-  - 🛡️ **[Centinela Yeib](https://apps.microsoft.com/detail/9P2PZ9R47CRG):** Bóveda de cifrado AES-256, borrado seguro y monitoreo de productividad.
-  - 🔄 **[HyperConverter](https://apps.microsoft.com/detail/9NLS4V2NGX5C):** Conversor masivo de archivos offline con extracción de texto OCR.
-  - ⚡ **[HyperActions](https://apps.microsoft.com/detail/9MTCP1QWX8ZW):** Automatización de tareas del sistema, renombrado masivo y atajos.
+- 🗣️ **[NeoTalker](https://apps.microsoft.com/detail/9P1GD2JKWCK4):** Ultra-lightweight 64-bit Rust TTS voice synthesizer (~2.5 MB RAM with SVOX Pico) supporting **Piper ONNX** neural voices downloadable via our AI Library.
+- 🖋️ **[Segno PDF](https://apps.microsoft.com/detail/9ph8kk70mk9m):** 100% offline PDF viewer, signer, and form filler with Canvas acceleration in Rust & Tauri v2.
+- 🎧 **[Ambiencer](https://apps.microsoft.com/detail/9P05FM70XVDX):** Offline soundscapes and animated backgrounds for deep focus.
+- 🎨 **[DesignLab](https://apps.microsoft.com/detail/9NVT4TLV3XM4):** Offline workspace and mini-suite for graphic design and UI/UX.
+- 📝 **[SubSero](https://apps.microsoft.com/detail/9nqd3fbs9zlx):** Smart subtitle editor with timeline sync and offline contextual translation.
+- 💰 **[ConTroll](https://apps.microsoft.com/detail/9PM5FNXJH9D5):** 100% offline gamified personal finance manager (Troll-o-meter) with a smart spreadsheet import wizard.
+- 🧩 **[Trivioku](https://apps.microsoft.com/detail/9n5qsqwzw4qh):** 100% offline mega-suite of 30+ brain games, trivia, and classic card decks in Rust & Tauri v2, featuring a customizable 2.5D Player Room.
+- 🧞 **[GenieJinn](https://apps.microsoft.com/detail/9P27H1V8730K):** 100% local, offline multimodal AI studio for Windows (LLM/VLM chat, local RAG, image, music, video & voice).
+- 📁 **[HyperFolder](https://apps.microsoft.com/detail/9NP57T3T4N1F):** All-in-one suite unifying the 4 standalone applications below:
+  - 📄 **[PDF Yeib](https://apps.microsoft.com/detail/9MST8VSWDZD7):** 100% offline visual PDF editing, management, and conversion.
+  - 🛡️ **[Centinela Yeib](https://apps.microsoft.com/detail/9P2PZ9R47CRG):** AES-256 encryption vault, secure file wiping, and passive productivity tracking.
+  - 🔄 **[HyperConverter](https://apps.microsoft.com/detail/9NLS4V2NGX5C):** Bulk offline file converter with native OCR text extraction.
+  - ⚡ **[HyperActions](https://apps.microsoft.com/detail/9MTCP1QWX8ZW):** System task automation, bulk renaming, macros, and shortcuts.
 
-### 💼 Mi Ecosistema Privado (Closed-Source)
-Aunque los repositorios son privados, aquí tienes un vistazo a lo que construyo todos los días:
+### 💼 Private Ecosystem (Closed-Source)
+Even though these repositories are private, here is a look at what I build every day:
 
-- 💻 **[Mi Portafolio](https://yeib.cl):** El ecosistema completo de marca personal y escaparate tecnológico.
-- 📚 **[FreeBlioteca](https://freeblioteca.cl):** Un ecosistema completo de gestión literaria.
-- 📈 **[Indicadores y Datos](https://indicadoresydatos.cl):** Sistema de monitoreo y análisis financiero.
-- 🧰 **[Yeib Tools](https://tools.yeib.cl):** Portal satélite de micro-herramientas gratuitas en PHP nativo (transcripción, análisis de archivos y utilidades web).
-- 🐉 **[Cronicón](https://cronicon.cl):** Plataforma híbrida que fusiona una red social con un juego de rol MMO (RPG).
-- 🌌 **[Proteo](https://proteo.yeib.cl):** Experimento de morfología web fluida y consciencia artificial evolutiva en Laravel, donde una entidad autónoma muta su diseño, lógica y narrativa mediante IA en tiempo real.
-- 📧 **[YeibMail](https://mail.yeib.cl):** Solución de correo corporativo seguro e independiente.
-- 🎯 **[LicitaMejor](https://licitamejor.yeib.cl):** Plataforma SaaS de inteligencia estratégica con IA y radar en tiempo real para licitaciones públicas en Mercado Público.
-- ⚖️ **[Notaría Libre](https://notaria.yeib.cl):** Plataforma B2B para la modernización de oficios notariales con firmas digitales y trazabilidad de documentos.
-- 🏛️ **[JurisprudencIA](https://jurisprudencia.yeib.cl):** Plataforma SaaS de inteligencia jurídica y deliberación multi-IA para análisis normativo (BCN), dictámenes de Contraloría (CGR) y sentencias judiciales (PJUD).
+- 💻 **[Portfolio](https://yeib.cl):** Personal brand ecosystem and tech showcase.
+- 📚 **[FreeBlioteca](https://freeblioteca.cl):** Full-featured free digital public library and literary management platform.
+- 📈 **[Indicadores y Datos](https://indicadoresydatos.cl):** Financial monitoring and economic data analysis system.
+- 🧰 **[Yeib Tools](https://tools.yeib.cl):** Free web micro-tools portal built in native PHP (transcription, file analysis, and web utilities).
+- 🐉 **[Cronicón](https://cronicon.cl):** Hybrid platform blending a social network with a role-playing MMO (RPG).
+- 🌌 **[Proteo](https://proteo.yeib.cl):** Fluid web morphology and evolving AI consciousness experiment in Laravel, where an autonomous entity mutates its design, logic, and narrative in real time.
+- 📧 **[YeibMail](https://mail.yeib.cl):** Independent, secure corporate email solution.
+- 🎯 **[LicitaMejor](https://licitamejor.yeib.cl):** AI-powered strategic intelligence SaaS and real-time radar for public procurement (Mercado Público).
+- ⚖️ **[Notaría Libre](https://notaria.yeib.cl):** B2B platform modernizing notary workflows with digital signatures and document traceability.
+- 🏛️ **[JurisprudencIA](https://jurisprudencia.yeib.cl):** Legal intelligence and multi-AI deliberation SaaS for statutory analysis (BCN), Comptroller rulings (CGR), and court decisions (PJUD).
 
-### 🤝 Clientes Destacados
-- 🌿 **[Limpieza y Jardinería Maule](https://limpiezayjardineriamaule.cl):** Solución digital para nuestro primer cliente de confianza.
+### 🤝 Featured Clients
+- 🌿 **[Limpieza y Jardinería Maule](https://limpiezayjardineriamaule.cl):** Digital solution for our first trusted client.
 
-### 🌍 Proyectos Abiertos (Open-Source)
-- 📄 **[Segno PDF](https://github.com/yeib/Segno-PDF):** Visor, firma y relleno de PDFs 100% offline con aceleración Canvas en Rust & Tauri v2 (disponible gratis en [Microsoft Store](https://apps.microsoft.com/detail/9ph8kk70mk9m)).
-- 🔍 **[Yeivily](https://github.com/yeib/yeivily):** Servidor de búsqueda ligero y proveedor MCP estilo Tavily para setups de LLMs locales (Ollama, Goose, LangChain), sin API keys, sin Docker y con footprint mínimo. *Python, stdlib, ddgs*.
-- 🖨️ **[yeib_print](https://crates.io/crates/yeib_print):** Motor de impresión directa Win32 GDI sin márgenes ni diálogos del navegador para Rust y Tauri en Windows ([GitHub](https://github.com/yeib/yeib_print)). *Rust, Win32 GDI*.
-- 🕵️‍♂️ **[Scrapic](https://github.com/yeib/scrapic_core):** Framework OSINT para extracción masiva de datos (Imágenes, Dorking, Spider Crawler). *Python, Streamlit*.
-- 🕸️ **[NexusGraph](https://github.com/yeib/osint-grapher):** Visualizador interactivo de redes y comunidades OSINT a partir de datos tabulares, con soporte para algoritmos de grafos. *R, Shiny, visNetwork*.
-- 🪪 **[CV Interactivo](https://github.com/yeib/CV):** Plantilla web moderna, interactiva y bilingüe en tiempo real con efecto Glassmorphism y cero dependencias de build. *Alpine.js, Tailwind CSS, JavaScript*.
-- 🧠 **[Yeib Models Hub](https://github.com/yeib/yeib-models):** Distribución oficial de pesos abiertos en GitHub Releases (voces Piper ONNX, Whisper GGML y Bergamot NMT) para NeoTalker, SubSero y HyperDesktop.
-- 🤗 **[GenieJinn Models (Hugging Face)](https://huggingface.co/yeib/geniejinn-models):** Repositorio curado de modelos GGUF y creativos por nivel de VRAM para ejecución local en GenieJinn.
+### 🌍 Open-Source Projects
+- 📄 **[Segno PDF](https://github.com/yeib/Segno-PDF):** 100% offline PDF viewer, signer, and form filler with Canvas acceleration in Rust & Tauri v2 (free on [Microsoft Store](https://apps.microsoft.com/detail/9ph8kk70mk9m)).
+- 🔍 **[Yeivily](https://github.com/yeib/yeivily):** Lightweight Tavily-style search server and MCP provider for local LLM setups (Ollama, Goose, LangChain) with zero API keys, zero Docker, and minimal footprint. *Python, stdlib, ddgs*.
+- 🖨️ **[yeib_print](https://crates.io/crates/yeib_print):** Zero-margin direct Win32 GDI printing engine without browser dialogs for Rust and Tauri on Windows ([GitHub](https://github.com/yeib/yeib_print)). *Rust, Win32 GDI*.
+- 🕵️‍♂️ **[Scrapic](https://github.com/yeib/scrapic_core):** OSINT framework for bulk data extraction (Images, Dorking, Spider Crawler). *Python, Streamlit*.
+- 🕸️ **[NexusGraph](https://github.com/yeib/osint-grapher):** Interactive OSINT network and community visualizer from tabular data with graph algorithm support. *R, Shiny, visNetwork*.
+- 🪪 **[Interactive CV](https://github.com/yeib/CV):** Modern, interactive, real-time bilingual web CV template with Glassmorphism and zero build dependencies. *Alpine.js, Tailwind CSS, JavaScript*.
+- 🧠 **[Yeib Models Hub](https://github.com/yeib/yeib-models):** Official open-weights distribution via GitHub Releases (Piper ONNX voices, Whisper GGML, and Bergamot NMT) for NeoTalker, SubSero, and HyperDesktop.
+- 🤗 **[GenieJinn Models (Hugging Face)](https://huggingface.co/yeib/geniejinn-models):** Curated repository of GGUF and creative models organized by VRAM tier for local execution in GenieJinn.
 
-### 🛠️ Proyectos en Desarrollo
-- ⚙️ **[Zaraz Studio](https://github.com/yeib/ZarazStudio):** Motor de videojuegos y suite IDE **100% No-Code** para juegos de simulación, estrategia y RPG. Diseñado con una arquitectura modular, ultra liviana y escalable:
-  - ⚡ **Núcleo Lógico:** Rust (Multi-hilo, Quadtrees 2D, Utility AI & Pathfinding A*)
-  - 🎮 **Motor Gráfico:** WGPU
-  - 🎨 **Interfaces & Herramientas:** Egui
-  - 🌐 **Portabilidad Extrema:** WebAssembly (WASM)
-  - 📦 **Empaquetado Escritorio:** Tauri v2 & Exportador Standalone (.EXE)
-  - 🤖 **IA Generativa Local & Offline:** Integración de modelos abiertos 100% offline (sin cuotas ni APIs externas) para generación de textos, personajes, escenarios, edificios e imágenes.
-- ⚔️ **Bestiario:** Videojuego RPG / Gacha de combate estratégico y cartas coleccionables multiplataforma (Web en Laravel, Android en Kotlin y cliente de escritorio para Steam en Rust + Tauri). Diseñado con arenas tácticas por turnos, economía de sobres, sincronización *cross-play* y narración dramática de combates con IA.
-- 🏗️ **Próximas Aplicaciones Nativas (Rust + Tauri v2):** Actualmente en construcción para sumar al catálogo de la Microsoft Store:
-  - ✨ **[HyperDesktop](https://github.com/yeib/HyperDesktop):** La suite definitiva del ecosistema Yeib para reimaginar por completo el escritorio de Windows.
-  - 📓 **Cronis:** Bitácora personal y diario de vida cifrado con seguimiento de hábitos y notas cronológicas.
-  - 🌳 **Ramify:** Constructor visual de árboles genealógicos, cronologías históricas y mapeo de relaciones.
+### 🛠️ Projects in Development
+- ⚙️ **[Zaraz Studio](https://github.com/yeib/ZarazStudio):** **100% No-Code** game engine and IDE suite for simulation, strategy, and RPG games. Built with a modular, ultra-lightweight, and scalable architecture:
+  - ⚡ **Core Engine:** Rust (Multi-threaded, 2D Quadtrees, Utility AI & A* Pathfinding)
+  - 🎮 **Graphics Engine:** WGPU
+  - 🎨 **UI & Tooling:** Egui
+  - 🌐 **Extreme Portability:** WebAssembly (WASM)
+  - 📦 **Desktop Packaging:** Tauri v2 & Standalone Exporter (.EXE)
+  - 🤖 **Local & Offline Generative AI:** 100% offline open-weights integration (no quotas or external APIs) for generating text, characters, environments, buildings, and images.
+- ⚔️ **Bestiario:** Cross-platform strategic RPG / Gacha collectible card battle game (Laravel web core, Android in Kotlin, and Steam desktop client in Rust + Tauri). Features turn-based tactical arenas, pack economy, cross-play sync, and AI-powered dramatic match narration.
+- 🏗️ **Upcoming Native Apps (Rust + Tauri v2):** Currently in active development for the Microsoft Store:
+  - ✨ **[HyperDesktop](https://github.com/yeib/HyperDesktop):** The definitive Yeib Ecosystem suite to completely reimagine the Windows desktop.
+  - 📓 **Cronis:** Encrypted personal journal and life log with habit tracking and chronological notes.
+  - 🌳 **Ramify:** Visual family tree, historical timeline, and relationship mapping builder.
 
 ---
 <div align="center">
-  <i>"Ideas que cobran vida"</i>
+  <i>"Ideas brought to life"</i>
 </div>
